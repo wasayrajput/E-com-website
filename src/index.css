@@ -1,0 +1,16 @@
+*{
+  margin: 0;
+  padding: 0;
+  transition: 0.2s linear;
+  font-family: Arial;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+}
+
+body{
+    font-family: Arial;
+    /* background-color: #EFF2F4; */
+    background-color: white;
+}

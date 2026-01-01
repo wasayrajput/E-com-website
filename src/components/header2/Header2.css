@@ -1,0 +1,36 @@
+.panel{
+    height: 56px;
+    background-color: white;
+    display: flex;
+    color: #1C1C1C;
+    padding-left: 78px;
+    padding-right: 78px;
+    align-items: center;
+    justify-content: space-evenly;
+    border-bottom: 1px solid #ddd;
+}
+
+.panel-ops{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 70%;
+    font-size: 16px;
+}
+
+.panel-ops p{
+    cursor: pointer;
+}
+
+
+.panel-ops select{
+    border: none;
+}
+
+.panel-ops .bars{
+    font-size: 24px;
+}
+
+.panel-deals select{
+    border: none;
+}
